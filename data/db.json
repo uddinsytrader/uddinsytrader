@@ -1,0 +1,486 @@
+{
+  "orders": [
+    {
+      "_id": "ORD-1775901061533",
+      "customer": {
+        "name": "Haris Khan",
+        "email": "hk129781@gmail.com",
+        "phone": "03112669166",
+        "address": "House no L58 Ghor Green City Malir Karachi"
+      },
+      "items": [
+        {
+          "_id": "1775856643696",
+          "name": "bebambi",
+          "price": 33,
+          "details": "hafa",
+          "image": [
+            "https://bebambi.com/cdn/shop/articles/blog_all_1024x1024.jpg?v=1724414974"
+          ],
+          "slug": {
+            "current": "bebambi"
+          },
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 33,
+      "status": "Pending",
+      "createdAt": "2026-04-11T09:51:01.533Z"
+    },
+    {
+      "_id": "ORD-1778436437499",
+      "customer": {
+        "name": "haris khan",
+        "email": "wumais12@gmail.com",
+        "phone": "03112669166",
+        "address": "landhi korangi"
+      },
+      "items": [
+        {
+          "name": "Wipes Tea Tree Oil (White) 80pcs",
+          "price": 370,
+          "details": "Keep your baby’s skin protected and refreshed with Mothercare Wipes Tea Tree Oil (White). This specialized variant is formulated for parents who seek the natural purifying benefits of Tea Tree Oil combined with the trusted gentleness of Mothercare. Known for its mild antibacterial and soothing properties, Tea Tree Oil helps keep the diaper area clean and healthy, acting as a natural shield against the bacteria that can lead to skin irritation and redness.\n\nThe White 80pcs pack features a secure flip-top lid designed to lock in every drop of moisture, ensuring that each wipe remains effective from the first to the last. These Tea Tree Oil Baby Wipes are meticulously crafted to be alcohol-free, hypoallergenic, and pH-balanced. The inclusion of natural extracts ensures that while the wipes are tough on messes, they remain incredibly soft on your newborn’s delicate skin, providing a cooling sensation that is especially comforting in warm climates.\n\nDermatologically tested for maximum safety, these wipes offer a durable, cloth-like texture that makes cleaning efficient and stress-free. The clean, herbal scent of Tea Tree Oil provides a natural freshness without the need for heavy synthetic perfumes. Whether you are at home or on the move, Mothercare White Wipes offer a hygienic and soothing solution for diaper changes, messy hands, and everyday cleanups.",
+          "image": [
+            "https://themothercare.pk/cdn/shop/files/Mothercare_Baby_Wipes_Green_Tea_Tree_Oil.webp?v=1778147430"
+          ],
+          "brandId": "brand-1778259694881",
+          "subCategory": "Baby Wipes",
+          "wholesalePrice": 88,
+          "wholesaleQty": 44,
+          "bulkPrice": 44,
+          "bulkQty": 44,
+          "varieties": [],
+          "slug": {
+            "current": "wipes-tea-tree-oil-(white)-80pcs"
+          },
+          "_id": "local_1778349502240",
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 370,
+      "paymentMethod": "Cash on Delivery",
+      "status": "Pending",
+      "createdAt": "2026-05-10T18:07:17.499Z"
+    }
+  ],
+  "products": [
+    {
+      "_id": "1776782236665",
+      "name": "Blue star Glass Fider ",
+      "price": 888,
+      "details": "250ml/150ml",
+      "image": [
+        "https://iili.io/BrOyDEN.jpg"
+      ],
+      "brandId": "brand-3",
+      "wholesalePrice": 585,
+      "wholesaleQty": 12,
+      "bulkPrice": 88,
+      "bulkQty": 556,
+      "slug": {
+        "current": "blue-star-glass-fider-"
+      },
+      "subCategory": "",
+      "varieties": []
+    },
+    {
+      "name": "Baby Lotion Natural & Mild",
+      "price": 88,
+      "details": "Mothercare Baby Lotion Natural And Mild is the ultimate solution for parents seeking a pure, chemical-free moisturizer for their newborn. Formulated with plant-based ingredients, this best baby lotion in Pakistan focuses on strengthening the skin’s natural lipid barrier. Its hypoallergenic formula is specifically designed for ultra-sensitive skin, ensuring 24-hour hydration without the use of parabens or synthetic dyes.\n\nIn the dry Pakistani climate, this baby lotion for dry skin absorbs instantly, leaving no sticky residue. It is enriched with natural soothing agents that prevent itching and flakiness, making it the ideal post-bath essential. Whether you are looking for a daily moisturizer or a safe baby skin whitening lotion that enhances a healthy, natural glow, this Natural variant provides the purest care. At a competitive baby lotion price, it offers premium quality that rivals international brands.",
+      "image": [
+        "https://themothercare.pk/cdn/shop/files/SmallMothercare_Baby_Lotion_Natural_And_Mild_Small_to_Medium_Size_Bottle.jpg?v=1778054472"
+      ],
+      "brandId": "brand-1778259694881",
+      "wholesalePrice": 88,
+      "wholesaleQty": 777,
+      "bulkPrice": 888,
+      "bulkQty": 88,
+      "varieties": [
+        {
+          "name": "Small 60ml ",
+          "price": 78,
+          "image": "https://themothercare.pk/cdn/shop/files/SmallMothercare_Baby_Lotion_Natural_And_Mild_Small_to_Medium_Size_Bottle.jpg?v=1778054472",
+          "wholesalePrice": 55,
+          "wholesaleQty": 88,
+          "bulkPrice": 585,
+          "bulkQty": 55
+        },
+        {
+          "name": "Medium 100ml",
+          "price": 44,
+          "image": "https://themothercare.pk/cdn/shop/files/SmallMothercare_Baby_Lotion_Natural_And_Mild_Small_to_Medium_Size_Bottle.jpg?v=1778054472",
+          "wholesalePrice": 77,
+          "wholesaleQty": 5858,
+          "bulkPrice": 55,
+          "bulkQty": 44
+        },
+        {
+          "name": "Large 200ml",
+          "price": 885,
+          "image": "https://themothercare.pk/cdn/shop/files/SmallMothercare_Baby_Lotion_Natural_And_Mild_Small_to_Medium_Size_Bottle.jpg?v=1778054472",
+          "wholesalePrice": 585,
+          "wholesaleQty": 5,
+          "bulkPrice": 55,
+          "bulkQty": 55
+        },
+        {
+          "name": "Family 300ml",
+          "price": 55,
+          "image": "55",
+          "wholesalePrice": 55,
+          "wholesaleQty": 44,
+          "bulkPrice": 44,
+          "bulkQty": 44
+        }
+      ],
+      "slug": {
+        "current": "baby-lotion-natural-&-mild"
+      },
+      "_id": "local_1778260003544",
+      "subCategory": "Baby Lotion"
+    },
+    {
+      "name": "Baby Lotion French Berries",
+      "price": 888,
+      "details": "Elevate your baby’s skincare routine with the Mothercare Baby Lotion French Berries (New). This advanced formula combines the deep moisturizing power of traditional baby lotion with the antioxidant benefits of French Berry extracts. These natural extracts help protect the skin from environmental pollutants while providing a refreshing, mild scent that lasts all day.\n\nAs a top-tier baby lotion in Pakistan, this product is pH-balanced to match the delicacy of infant skin. It is highly recommended for parents looking for the best baby lotion in Pakistan with price transparency and high performance. The French Berries variant is particularly effective at keeping the skin supple and soft, preventing the ashy look associated with dryness. It’s an excellent choice for a gentle massage, promoting relaxation and healthy skin development.",
+      "image": [
+        "https://themothercare.pk/cdn/shop/files/Large_Mothercare_French_Berries.jpg?v=1778055020"
+      ],
+      "brandId": "brand-1778259694881",
+      "wholesalePrice": 54,
+      "wholesaleQty": 2,
+      "bulkPrice": 5,
+      "bulkQty": 4,
+      "varieties": [
+        {
+          "name": "Small 60ml",
+          "price": 255,
+          "image": "",
+          "wholesalePrice": 55,
+          "wholesaleQty": 55,
+          "bulkPrice": 55,
+          "bulkQty": 55
+        },
+        {
+          "name": "Medium 100ml",
+          "price": 55,
+          "image": "",
+          "wholesalePrice": 44,
+          "wholesaleQty": 454,
+          "bulkPrice": 55,
+          "bulkQty": 44
+        },
+        {
+          "name": " Large 200ml",
+          "price": 454,
+          "image": "",
+          "wholesalePrice": 55,
+          "wholesaleQty": 554,
+          "bulkPrice": 0,
+          "bulkQty": 0
+        },
+        {
+          "name": "Family 300ml",
+          "price": 454,
+          "image": "",
+          "wholesalePrice": 545,
+          "wholesaleQty": 44,
+          "bulkPrice": 44,
+          "bulkQty": 44
+        }
+      ],
+      "slug": {
+        "current": "baby-lotion-french-berries"
+      },
+      "_id": "local_1778260436125",
+      "subCategory": "Baby Lotion"
+    },
+    {
+      "name": "Baby Oil",
+      "price": 554,
+      "details": "Experience the gold standard of infant skincare with the Mothercare Baby Oil. Specifically formulated to cater to the sensitive needs of newborns, this mineral-based oil acts as a protective shield, locking in twice the moisture compared to standard lotions. Its ultra-mild, hypoallergenic formula ensures that your baby’s skin remains supple and nourished without the risk of irritation.\n\nThis versatile oil is an essential addition to your daily nursery routine. Whether used for a calming bedtime massage to soothe your infant’s muscles or applied after a warm bath to prevent dryness, it provides a smooth, non-greasy finish that absorbs quickly. Dermatologically tested and free from harsh chemicals, the Mothercare Baby Oil is designed to maintain the natural pH balance of delicate skin.\n\nPerfect for preventing chafing and treating dry patches, this pure oil leaves a subtle, clean scent that keeps your baby feeling fresh. Trust Mothercare to provide a gentle touch that supports your baby's skin health from day one.",
+      "image": [
+        "https://themothercare.pk/cdn/shop/files/Large_to_Family_Mothercare_Baby_Oil_Natural_And_Mild.webp?v=1778132751"
+      ],
+      "brandId": "brand-1778259694881",
+      "wholesalePrice": 544,
+      "wholesaleQty": 44,
+      "bulkPrice": 44,
+      "bulkQty": 44,
+      "varieties": [
+        {
+          "name": "Small 75ml",
+          "price": 5,
+          "image": "",
+          "wholesalePrice": 45,
+          "wholesaleQty": 55,
+          "bulkPrice": 55,
+          "bulkQty": 444
+        },
+        {
+          "name": "Medium 110ml",
+          "price": 44,
+          "image": "",
+          "wholesalePrice": 444,
+          "wholesaleQty": 0,
+          "bulkPrice": 0,
+          "bulkQty": 0
+        },
+        {
+          "name": " Large 200ml",
+          "price": 44,
+          "image": "",
+          "wholesalePrice": 55,
+          "wholesaleQty": 55,
+          "bulkPrice": 55,
+          "bulkQty": 55
+        },
+        {
+          "name": "Family 300ml",
+          "price": 545,
+          "image": "",
+          "wholesalePrice": 44,
+          "wholesaleQty": 44,
+          "bulkPrice": 4,
+          "bulkQty": 55
+        }
+      ],
+      "slug": {
+        "current": "baby-oil"
+      },
+      "_id": "local_1778260854912",
+      "subCategory": "Baby Oil"
+    },
+    {
+      "name": "Wipes Natural & Mild (pink) 80pcs",
+      "price": 370,
+      "details": "Give your baby the softest touch with Mothercare Wipes Natural & Mild (Pink). Designed specifically for newborns and infants with sensitive skin, these ultra-soft wipes provide a gentle yet effective way to clean your little one from head to toe. This Natural & Mild variant is infused with a soothing lotion containing Aloe Vera, Vitamin E, and Chamomile, ensuring that every wipe not only cleanses but also nourishes and protects the skin’s natural moisture barrier.\n\nThe Pink 80pcs pack features a convenient resealable lid that locks in moisture, ensuring the last wipe is just as fresh as the first. These wipes are 100% alcohol-free, paraben-free, and pH-balanced, making them safe for daily use on the face, hands, and diaper area. Whether you are dealing with messy mealtimes or frequent diaper changes, the thick and durable texture of these wipes ensures they won't tear, providing a mess-free experience for parents.\n\nDermatologically tested and hypoallergenic, Mothercare Natural & Mild Wipes are the perfect choice for parents who prioritize purity and safety. The light, refreshing fragrance leaves your baby smelling clean without irritating their delicate senses. Keep a pack in your nursery and your diaper bag to ensure professional-grade care is always within reach.\n\n",
+      "image": [
+        "https://themothercare.pk/cdn/shop/files/Mothercare_Baby_Wipes_Pink_Natural_And_Mild.webp?v=1778147127"
+      ],
+      "brandId": "brand-1778259694881",
+      "subCategory": "Baby Wipes",
+      "wholesalePrice": 80,
+      "wholesaleQty": 4,
+      "bulkPrice": 5,
+      "bulkQty": 4,
+      "varieties": [],
+      "slug": {
+        "current": "wipes-natural-&-mild-(pink)-80pcs"
+      },
+      "_id": "local_1778349323671"
+    },
+    {
+      "name": "Wipes Shea Butter (Purple) 80pcs",
+      "price": 370,
+      "details": "Treat your baby to a luxurious cleansing experience with Mothercare Wipes Shea Butter (Purple). Specially formulated for babies who need an extra boost of hydration, these wipes are enriched with natural Shea Butter and Vitamin E. While standard wipes simply clean, our Shea Butter variant works to actively moisturize and soften the skin, making them the ideal choice for infants prone to dryness or those living in drier climates.\n\nThe Purple 80pcs pack is a nursery essential, featuring a sturdy flip-top lid that prevents evaporation and keeps every wipe saturated with our gentle, creamy lotion. These Shea Butter Baby Wipes are meticulously crafted to be alcohol-free, hypoallergenic, and pH-balanced, ensuring they respect the delicate chemistry of newborn skin. The addition of Shea Butter provides a natural protective layer that helps soothe the skin during every diaper change, reducing the risk of friction-based redness.\n\nDermatologically tested for peace of mind, these wipes offer a thick, embossed texture that handles messes efficiently while remaining incredibly soft to the touch. The subtle, comforting scent of Shea Butter leaves your little one smelling delightful without the use of harsh synthetic fragrances. Whether for a full-body refresh or a quick cleanup, Mothercare Purple Wipes provide the moisturizing care your baby deserves.",
+      "image": [
+        "https://themothercare.pk/cdn/shop/files/Mothercare_Baby_Wipes_Purple_Shea_Butter.webp?v=1778147242"
+      ],
+      "brandId": "brand-1778259694881",
+      "subCategory": "Baby Wipes",
+      "wholesalePrice": 77,
+      "wholesaleQty": 4,
+      "bulkPrice": 7,
+      "bulkQty": 4,
+      "varieties": [],
+      "slug": {
+        "current": "wipes-shea-butter-(purple)-80pcs"
+      },
+      "_id": "local_1778349419030"
+    },
+    {
+      "name": "Wipes Tea Tree Oil (White) 80pcs",
+      "price": 370,
+      "details": "Keep your baby’s skin protected and refreshed with Mothercare Wipes Tea Tree Oil (White). This specialized variant is formulated for parents who seek the natural purifying benefits of Tea Tree Oil combined with the trusted gentleness of Mothercare. Known for its mild antibacterial and soothing properties, Tea Tree Oil helps keep the diaper area clean and healthy, acting as a natural shield against the bacteria that can lead to skin irritation and redness.\n\nThe White 80pcs pack features a secure flip-top lid designed to lock in every drop of moisture, ensuring that each wipe remains effective from the first to the last. These Tea Tree Oil Baby Wipes are meticulously crafted to be alcohol-free, hypoallergenic, and pH-balanced. The inclusion of natural extracts ensures that while the wipes are tough on messes, they remain incredibly soft on your newborn’s delicate skin, providing a cooling sensation that is especially comforting in warm climates.\n\nDermatologically tested for maximum safety, these wipes offer a durable, cloth-like texture that makes cleaning efficient and stress-free. The clean, herbal scent of Tea Tree Oil provides a natural freshness without the need for heavy synthetic perfumes. Whether you are at home or on the move, Mothercare White Wipes offer a hygienic and soothing solution for diaper changes, messy hands, and everyday cleanups.",
+      "image": [
+        "https://themothercare.pk/cdn/shop/files/Mothercare_Baby_Wipes_Green_Tea_Tree_Oil.webp?v=1778147430"
+      ],
+      "brandId": "brand-1778259694881",
+      "subCategory": "Baby Wipes",
+      "wholesalePrice": 88,
+      "wholesaleQty": 44,
+      "bulkPrice": 44,
+      "bulkQty": 44,
+      "varieties": [],
+      "slug": {
+        "current": "wipes-tea-tree-oil-(white)-80pcs"
+      },
+      "_id": "local_1778349502240"
+    },
+    {
+      "name": "Go Rash Wipes 80pcs",
+      "price": 370,
+      "details": "Keep your baby’s skin protected and refreshed with Mothercare Wipes Tea Tree Oil (White). This specialized variant is formulated for parents who seek the natural purifying benefits of Tea Tree Oil combined with the trusted gentleness of Mothercare. Known for its mild antibacterial and soothing properties, Tea Tree Oil helps keep the diaper area clean and healthy, acting as a natural shield against the bacteria that can lead to skin irritation and redness.\n\nThe White 80pcs pack features a secure flip-top lid designed to lock in every drop of moisture, ensuring that each wipe remains effective from the first to the last. These Tea Tree Oil Baby Wipes are meticulously crafted to be alcohol-free, hypoallergenic, and pH-balanced. The inclusion of natural extracts ensures that while the wipes are tough on messes, they remain incredibly soft on your newborn’s delicate skin, providing a cooling sensation that is especially comforting in warm climates.\n\nDermatologically tested for maximum safety, these wipes offer a durable, cloth-like texture that makes cleaning efficient and stress-free. The clean, herbal scent of Tea Tree Oil provides a natural freshness without the need for heavy synthetic perfumes. Whether you are at home or on the move, Mothercare White Wipes offer a hygienic and soothing solution for diaper changes, messy hands, and everyday cleanups.",
+      "image": [
+        "https://themothercare.pk/cdn/shop/files/Mothercare_Go_Rash_Wipes.webp?v=1778147563"
+      ],
+      "brandId": "brand-1778259694881",
+      "subCategory": "Baby Wipes",
+      "wholesalePrice": 6,
+      "wholesaleQty": 45,
+      "bulkPrice": 55,
+      "bulkQty": 55,
+      "varieties": [],
+      "slug": {
+        "current": "go-rash-wipes-80pcs"
+      },
+      "_id": "local_1778349582414"
+    },
+    {
+      "name": "Baby Wipes Purse Pack - White",
+      "price": 180,
+      "details": "Mothercare Baby Wipes Purse Pack – White: Gentle and Hydrating Care for Your Baby\nKeep your baby’s skin fresh, clean, and soft with Mothercare Baby Wipes Purse Pack – White. These ultra-soft and dermatologically tested baby wipes provide gentle yet effective cleansing, making them perfect for everyday use.\n\nWhether you need quick clean-ups during diaper changes, feeding time, or outdoor adventures, these wipes offer a safe and soothing solution.\n\nEnriched with Aloe Vera, Vitamin E, and Chamomile Flower Extract, these wipes hydrate, nourish, and protect delicate skin while preventing irritation. Their compact and travel-friendly design makes them an essential baby care item for busy parents on the go.\n\nBenefits of Using Mothercare Baby Wipes Purse Pack – White\nOn-the-Go Convenience: A portable 25-piece pack, perfect for quick clean-ups anytime, anywhere.\nUltra-Gentle Formula: Made with Aloe Vera and Chamomile Extract to calm and soothe delicate skin.\nHydration Boost: Infused with Vitamin E and Allantoin to keep your baby’s skin soft and moisturized.\nLight, Refreshing Scent: Leaves a mild and pleasant fragrance without overpowering.\npH-Balanced and Hypoallergenic: Dermatologically tested and safe for daily use on sensitive skin.\nAt just PKR 180 for 25 pieces, these baby wipes offer premium care, affordability, and convenience in a compact package.\n\nKey Ingredients in Mothercare Baby Wipes Purse Pack – White\nMothercare Baby Wipes are formulated with a carefully selected blend of natural and skin-friendly ingredients to ensure gentle cleansing and nourishment for your baby’s delicate skin",
+      "image": [
+        "https://themothercare.pk/cdn/shop/files/Mothercare_Baby_Wipes_Purse_Pack_25_PCs.webp?v=1778147787"
+      ],
+      "brandId": "brand-1778259694881",
+      "subCategory": "Baby Wipes",
+      "wholesalePrice": 55,
+      "wholesaleQty": 44,
+      "bulkPrice": 55,
+      "bulkQty": 44,
+      "varieties": [],
+      "slug": {
+        "current": "baby-wipes-purse-pack---white"
+      },
+      "_id": "local_1778349667432"
+    },
+    {
+      "name": "Baby Wipes Purse Pack - Purple",
+      "price": 180,
+      "details": "Mothercare Baby Wipes Purse Pack - Purple: Gentle Care On-the-Go\nKeep your little one clean and fresh anytime, anywhere with the Mothercare Baby Wipes Purse Pack in Purple. This small, compact pack is perfectly sized to fit in your purse or diaper bag, ensuring you're always prepared for messes. Mothercare gentle wipes are specially formulated to be kind to your baby's delicate skin.\n\nBenefits of Using Mothercare Baby Wipes\nMothercare purse-sized baby wipes make cleanup a breeze, whether you're at home or out and about. The gentle formula helps to prevent skin irritation, leaving your baby's skin feeling soft and comfortable after each use. The convenient pack ensures you can easily grab a wipe whenever you need one.\n\nKey Ingredients\nMothercare uses only gentle and caring ingredients in baby wipes to protect your little one's skin.\n\nWater: Keeps Mothercare wipes moist and fresh.\nAloe Vera: Helps to soothe and calm delicate skin.\nVitamin E: A gentle antioxidant that helps to protect the skin.\nFlower Extract: Known for its calming properties.\nPerfume: A light and fresh scent.\nSodium Citrate: Helps to maintain the skin's natural pH balance.\n\nDirections for Use\nUsing Mothercare baby wipes is simple. Just open the pack, take out a wipe, and gently clean your baby's skin. Reseal the pack after each use to keep the wipes moist and ready for the next time.\n\nWhy Choose Mothercare Wipes\nChoosing Mothercare means choosing a brand that understands the needs of both babies and parents. Mothercare wipes are created with care, ensuring they are gentle enough for even the most sensitive skin. The purse pack design offers ultimate convenience for busy families.",
+      "image": [
+        "https://themothercare.pk/cdn/shop/files/Mothercare_Baby_Wipes_Purple_Purse_Pack_25PCs.webp?v=1778148002"
+      ],
+      "brandId": "brand-1778259694881",
+      "subCategory": "Baby Wipes",
+      "wholesalePrice": 5,
+      "wholesaleQty": 44,
+      "bulkPrice": 444,
+      "bulkQty": 4,
+      "varieties": [],
+      "slug": {
+        "current": "baby-wipes-purse-pack---purple"
+      },
+      "_id": "local_1778349758320"
+    },
+    {
+      "name": "Go Rash Baby Powder",
+      "price": 78,
+      "details": "Ensure your baby’s comfort with Mothercare Go Rash Baby Powder, the ultimate solution for delicate skin. Specifically formulated to combat irritation, this Baby Rash Powder provides a soothing protective barrier against dampness and friction. Whether you are dealing with mild redness or persistent discomfort, our Baby Rash Powder is designed to absorb excess moisture, leaving your little one’s skin dry, soft, and refreshed.\n\nAs a premium Baby Powder, the Go Rash Baby Powder is enriched with skin-loving ingredients like Zinc Oxide, Anti-Fungal Preservatives, and Vitamin E. These components work together to provide rapid relief from diaper rashes, inflammation, and itching. Unlike standard powders, Mothercare Go Rash Baby Powder is dermatologically tested and mild enough for daily use on newborns and infants.\n\nFor the best results, apply this Baby Rash Powder 2 to 3 times daily after cleaning the affected area. It is not just for babies; adults can also use it to soothe skin folds and prevent chafing. Trust the Mothercare Go Rash Baby Powder to keep your family’s skin healthy and irritation-free.",
+      "image": [
+        "https://themothercare.pk/cdn/shop/files/Mothercare_Baby_Go_Rash_Powder.jpg?v=1778131961"
+      ],
+      "brandId": "brand-1778259694881",
+      "subCategory": "Baby Powder",
+      "wholesalePrice": 55,
+      "wholesaleQty": 55,
+      "bulkPrice": 55,
+      "bulkQty": 55,
+      "varieties": [
+        {
+          "name": "Small 150gm",
+          "price": 885,
+          "image": "",
+          "wholesalePrice": 44,
+          "wholesaleQty": 44,
+          "bulkPrice": 55,
+          "bulkQty": 44
+        },
+        {
+          "name": "Large 250gm",
+          "price": 55,
+          "image": "",
+          "wholesalePrice": 55,
+          "wholesaleQty": 5,
+          "bulkPrice": 454,
+          "bulkQty": 44
+        }
+      ],
+      "slug": {
+        "current": "go-rash-baby-powder"
+      },
+      "_id": "local_1778350526306"
+    }
+  ],
+  "banners": [
+    {
+      "_id": "banner1",
+      "image": "https://freeimage.host/i/BVTpGou",
+      "buttonText": "Shop Now",
+      "product": "baby-care",
+      "desc": "Best baby care products in Pakistan",
+      "smallText": "20% OFF",
+      "midText": "Winter Sale",
+      "largeText1": "BABY",
+      "largeText2": "CARE",
+      "discount": "20%",
+      "saleTime": "Limited Time"
+    },
+    {
+      "_id": "banner2",
+      "image": "https://placehold.co/800x400/png",
+      "buttonText": "Shop Now",
+      "product": "baby-care",
+      "desc": "Premium products for your little ones",
+      "smallText": "Flat 30% OFF",
+      "midText": "Flash Sale",
+      "largeText1": "KIDS",
+      "largeText2": "LOVE",
+      "discount": "30%",
+      "saleTime": "This Week Only"
+    }
+  ],
+  "brands": [
+    {
+      "name": "CARE BABY",
+      "image": "data:image/jpeg;base64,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",
+      "_id": "brand-2"
+    },
+    {
+      "name": "JOHNSONS BABY",
+      "image": "data:image/png;base64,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",
+      "_id": "brand-3"
+    },
+    {
+      "name": "Mothercare",
+      "image": "https://themothercare.pk/cdn/shop/files/mothercare-logo-3-01.png?v=1772530451&width=300",
+      "_id": "brand-1778259694881"
+    }
+  ],
+  "paymentSettings": {
+    "jazzcash": "",
+    "easypaisa": "",
+    "bankName": "",
+    "bankAccount": "",
+    "bankTitle": "",
+    "whatsapp": "03154705035"
+  },
+  "subbrands": [
+    {
+      "name": "Baby Lotion",
+      "image": "https://themothercare.pk/cdn/shop/collections/Baby-Lotion_opti.webp?v=1773814980&width=600",
+      "brandId": "brand-1778259694881",
+      "_id": "subbrand-1778348340521"
+    },
+    {
+      "name": "Baby Oil",
+      "image": "https://themothercare.pk/cdn/shop/collections/Oil_opti.webp?v=1772085491&width=600",
+      "brandId": "brand-1778259694881",
+      "_id": "subbrand-1778348491855"
+    },
+    {
+      "name": "Baby Wipes",
+      "image": "https://themothercare.pk/cdn/shop/collections/Baby-Wipes_opti_f622117d-53f9-444a-9af4-66f5cc8aab58.webp?v=1772085562&width=600",
+      "brandId": "brand-1778259694881",
+      "_id": "subbrand-1778348807293"
+    },
+    {
+      "name": "Baby Powder",
+      "image": "https://themothercare.pk/cdn/shop/collections/Baby-Powder_opti.webp?v=1772085595&width=600",
+      "brandId": "brand-1778259694881",
+      "_id": "subbrand-1778350560288"
+    }
+  ]
+}
