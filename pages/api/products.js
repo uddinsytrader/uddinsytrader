@@ -26,7 +26,9 @@ export default async function handler(req, res) {
   } else if (req.method === 'DELETE') {
     try {
       const { id } = req.body;
-      await collection.deleteOne({ _id: id });
+      let queryId = id;
+      try { queryId = new ObjectId(id); } catch(e) {}
+      await collection.deleteOne({ $or: [{ _id: id }, { _id: queryId }] });
       res.status(200).json({ success: true });
     } catch (error) {
       res.status(500).json({ error: 'Failed to delete product' });
@@ -35,11 +37,13 @@ export default async function handler(req, res) {
     try {
       const { updatedProduct } = req.body;
       const id = updatedProduct._id;
+      let queryId = id;
+      try { queryId = new ObjectId(id); } catch(e) {}
       delete updatedProduct._id; // Remove _id from update body
       
       updatedProduct.slug = { current: updatedProduct.name.toLowerCase().replace(/ /g, '-') };
       
-      await collection.updateOne({ _id: id }, { $set: updatedProduct });
+      await collection.updateOne({ $or: [{ _id: id }, { _id: queryId }] }, { $set: updatedProduct });
       res.status(200).json({ ...updatedProduct, _id: id });
     } catch (error) {
       res.status(500).json({ error: 'Failed to update product' });
