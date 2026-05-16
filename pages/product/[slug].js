@@ -107,7 +107,7 @@ const ProductDetails = ({ product, products }) => {
                     fontWeight: 'bold'
                   }}
                 >
-                  Standard
+                  {product.baseUnit || 'Standard'}
                 </button>
                 {varieties.map((v, i) => (
                   <button 

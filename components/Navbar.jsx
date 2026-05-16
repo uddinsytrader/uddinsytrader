@@ -19,7 +19,7 @@ const Navbar = () => {
 
   return (
     <div className="navbar-container" style={{ direction: language === 'ur' ? 'rtl' : 'ltr' }}>
-      <p className="logo">
+      <p className="logo" style={{ color: '#f02d34', fontWeight: '900', fontSize: '20px' }}>
         <Link href="/">Uddinsy Trader</Link>
       </p>
 
@@ -45,8 +45,8 @@ const Navbar = () => {
         <button 
           onClick={toggleLanguage}
           style={{ 
-            background: 'white', 
-            color: '#f02d34', 
+            background: '#f02d34', 
+            color: 'white', 
             border: 'none', 
             padding: '5px 12px', 
             borderRadius: '5px', 
@@ -58,9 +58,9 @@ const Navbar = () => {
           {language === 'en' ? 'اردو' : 'English'}
         </button>
 
-        <button type="button" className="cart-icon" onClick={() => setShowCart(true)}>
+        <button type="button" className="cart-icon" style={{ color: '#333' }} onClick={() => setShowCart(true)}>
           <AiOutlineShopping />
-          <span className="cart-item-qty">{totalQuantities}</span>
+          <span className="cart-item-qty" style={{ color: 'white' }}>{totalQuantities}</span>
         </button>
       </div>
 

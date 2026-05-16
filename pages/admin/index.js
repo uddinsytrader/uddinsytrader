@@ -87,6 +87,7 @@ const AdminPanel = () => {
         wholesaleQty: parseInt(form.wholesaleQty) || 0,
         bulkPrice: parseFloat(form.bulkPrice) || 0,
         bulkQty: parseInt(form.bulkQty) || 0,
+        baseUnit: form.baseUnit || '',
         varieties: (form.varieties || []).map(v => ({
           name: v.name,
           price: parseFloat(v.price) || 0,
@@ -178,6 +179,7 @@ const AdminPanel = () => {
       wholesaleQty: product.wholesaleQty || '',
       bulkPrice: product.bulkPrice || '',
       bulkQty: product.bulkQty || '',
+      baseUnit: product.baseUnit || '',
       varieties: product.varieties || []
     });
     window.scrollTo(0, 0);
@@ -185,7 +187,7 @@ const AdminPanel = () => {
 
   const cancelEdit = () => {
     setEditingId(null);
-    setForm({ name: '', price: '', details: '', image: '', brandId: '', subCategory: '', wholesalePrice: '', wholesaleQty: '', bulkPrice: '', bulkQty: '', varieties: [] });
+    setForm({ name: '', price: '', details: '', image: '', brandId: '', subCategory: '', wholesalePrice: '', wholesaleQty: '', bulkPrice: '', bulkQty: '', baseUnit: '', varieties: [] });
   };
 
   const handleOrderStatus = async (id, newStatus) => {
@@ -487,7 +489,10 @@ const AdminPanel = () => {
               <h2>{editingId ? 'Edit Product' : 'Add New Product'}</h2>
               <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                 <input type="text" name="name" placeholder="Product Name" value={form.name} onChange={handleChange} required style={{ padding: '8px' }} />
-                <input type="number" name="price" placeholder="Price" value={form.price} onChange={handleChange} required style={{ padding: '8px' }} />
+                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px' }}>
+                  <input type="number" name="price" placeholder="Price" value={form.price} onChange={handleChange} required style={{ padding: '8px' }} />
+                  <input type="text" name="baseUnit" placeholder="Base Unit (e.g. 50ml, 100g) - Optional" value={form.baseUnit || ''} onChange={handleChange} style={{ padding: '8px' }} />
+                </div>
                 <textarea name="details" placeholder="Product Details" value={form.details} onChange={handleChange} required style={{ padding: '8px' }} />
                 <input type="text" name="image" placeholder="Image URL (e.g. /images/headphone.png)" value={form.image} onChange={handleChange} required style={{ padding: '8px' }} />
 
